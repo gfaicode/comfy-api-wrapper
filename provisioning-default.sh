@@ -26,8 +26,8 @@ WORKFLOWS=(
 )
 
 CHECKPOINT_MODELS=(
-    "https://civitai.com/api/download/models/2469412?type=Model&format=SafeTensor&size=pruned&fp=fp16"
-    "https://civitai.com/api/download/models/2114187?type=Model&format=SafeTensor&size=pruned&fp=fp16"
+	"https://huggingface.co/cyberdelia/CyberRealisticPony/resolve/main/CyberRealisticPony_V15.0_FP16.safetensors"
+	"https://huggingface.co/gfaione/PrefectPonyXL/resolve/main/prefectPonyXL_v6.safetensors"
 )
 
 UNET_MODELS=(
